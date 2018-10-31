@@ -1,0 +1,1 @@
+A feature-packed WordPress starter plugin for building custom-tailored websites.
