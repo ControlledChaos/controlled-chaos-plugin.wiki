@@ -1,1 +1,1 @@
-Welcome to the controlled-chaos-plugin wiki!
+Welcome to the Controlled Chaos Plugin wiki!
